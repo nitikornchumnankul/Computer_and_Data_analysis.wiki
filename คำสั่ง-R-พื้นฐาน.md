@@ -21,9 +21,10 @@ matrix(ค่า 1 ถึง 9,มี 3 คอลัมม์,)
 [2,]    2    5    8
 [3,]    3    6    9
 ```
+```
 [] if condition
 set.seed() คือ
-
+```
 rnorm()
 
 subset by position
